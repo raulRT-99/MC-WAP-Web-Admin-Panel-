@@ -1,0 +1,7 @@
+name: MC-WAP
+version: 1.0
+
+main: org.raul.plugins.MCWAP
+api-version: 1.18
+author: Raul
+description: Web Admin Panel
